@@ -6,7 +6,13 @@
 | Awesome | Description |
 | --- | --- |
 | [ChatGPT](https://chat.openai.com/?ref=awe50meAI) |  |
-| [Chat D-ID](https://chat.d-id.com/?ref=awe50meAI) |  |
+| [Chat D-ID](https://chat.d-id.com/?ref=awe50meAI
+
+## Video object removal
+
+| Awesome | Description |
+| --- | --- |
+| [EraseClip](https://eraseclip.com/) | Remove unwanted objects, text, and timestamps from your own videos and photos with local browser AI or optional cloud processing. |) |  |
 | [Dialogflow](https://cloud.google.com/dialogflow/?ref=awe50meAI) |  |
 | [Watson Assistant](https://www.ibm.com/products/watson-assistant/?ref=awe50meAI) |  |
 | [Microsoft Bot Framework](https://dev.botframework.com/?ref=awe50meAI) |  |
@@ -442,3 +448,10 @@
 | [Chatshape](https://www.chatshape.com/?ref=awe50meAI) | Build AI Chatbots from your content, remarkably fast |
 | [numerous.ai](https://numerous.ai/?ref=awe50meAI) | Extract text, categorize, generate formulas, and use ChatGPT right inside your spreadsheet |
 | [glass.ai](https://www.glass.ai/?ref=awe50meAI)| Transforming sector and company research with AI |
+
+
+## Video object removal
+
+| Awesome | Description |
+| --- | --- |
+| [EraseClip](https://eraseclip.com/) | Remove unwanted objects, text, and timestamps from your own videos and photos with local browser AI or optional cloud processing. |
